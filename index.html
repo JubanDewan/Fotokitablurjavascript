@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gesture Camera</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Foto Kita Blur </h1>
+
+        <div class="camera-box">
+
+            <video
+                id="video"
+                autoplay
+                playsinline>
+            </video>
+
+            <canvas id="canvas"></canvas>
+
+            <!-- Flash -->
+            <div id="flash"></div>
+
+            <!-- Countdown -->
+            <div id="countdown"></div>
+
+        </div>
+
+        <h2 style="display: none;" id="gesture">
+            Tidak ada tangan
+        </h2>
+
+        <div style="display: none;" class="photo-container">
+
+            <h2></h2>
+
+            <img
+                id="photo"
+                alt="Hasil foto">
+
+        </div>
+
+        <button style="display: none;" id="download">
+            Download Foto
+        </button>
+
+    </div>
+
+    <script
+        type="module"
+        src="script.js">
+    </script>
+
+</body>
+</html>
